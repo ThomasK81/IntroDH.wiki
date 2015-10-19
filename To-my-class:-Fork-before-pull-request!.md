@@ -9,3 +9,5 @@ Then you push the changes to your fork.
 Then you create a pull request: https://help.github.com/articles/using-pull-requests/
 
 Have fun!
+
+**PS:** You can also directly add your md file to github using your browser, but eventually you should learn how to do it via forking, pushing, and then pull-requesting.
